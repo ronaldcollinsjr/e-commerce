@@ -90,14 +90,14 @@ export const HomePage = () => {
       </section>
 
       {/* Marquee */}
-      <Marquee>
+      <MarqueeWrapper>
         <MarqueeItem>FREE SHIPPING OVER $100</MarqueeItem>
         <MarqueeItem>HANDCRAFTED WITH LOVE</MarqueeItem>
         <MarqueeItem>30-DAY RETURNS</MarqueeItem>
         <MarqueeItem>SECURE CHECKOUT</MarqueeItem>
         <MarqueeItem>FREE SHIPPING OVER $100</MarqueeItem>
         <MarqueeItem>HANDCRAFTED WITH LOVE</MarqueeItem>
-      </Marquee>
+      </MarqueeWrapper>
 
       {/* Categories */}
       <section className="py-16 bg-muted noise-overlay">
