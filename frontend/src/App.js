@@ -1,53 +1,110 @@
-import { useEffect } from "react";
+import React, { useEffect } from "react";
 import "@/App.css";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
+import { Toaster } from "./components/ui/sonner";
 import axios from "axios";
 
-const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
-const API = `${BACKEND_URL}/api`;
+// Context Providers
+import { AuthProvider, useAuth } from "./context/AuthContext";
+import { CartProvider } from "./context/CartContext";
 
-const Home = () => {
-  const helloWorldApi = async () => {
-    try {
-      const response = await axios.get(`${API}/`);
-      console.log(response.data.message);
-    } catch (e) {
-      console.error(e, `errored out requesting / api`);
-    }
-  };
+// Layout Components
+import { Navbar } from "./components/Navbar";
+import { Footer } from "./components/Footer";
 
+// Pages
+import { HomePage } from "./pages/HomePage";
+import { ProductsPage } from "./pages/ProductsPage";
+import { ProductDetailPage } from "./pages/ProductDetailPage";
+import { CartPage } from "./pages/CartPage";
+import { CheckoutPage } from "./pages/CheckoutPage";
+import { LoginPage, RegisterPage } from "./pages/AuthPages";
+import { OrdersPage, OrderDetailPage } from "./pages/OrdersPage";
+import { AdminLayout, AdminDashboardPage, AdminProductsPage, AdminOrdersPage } from "./pages/AdminPages";
+
+const API = `${process.env.REACT_APP_BACKEND_URL}/api`;
+
+// Protected Route Component
+const ProtectedRoute = ({ children }) => {
+  const { user, loading } = useAuth();
+  
+  if (loading) {
+    return (
+      <div className="min-h-screen flex items-center justify-center">
+        <div className="w-16 h-16 border-4 border-black border-t-primary animate-spin"></div>
+      </div>
+    );
+  }
+  
+  if (!user) {
+    return <Navigate to="/login" replace />;
+  }
+  
+  return children;
+};
+
+// Layout wrapper for public pages
+const PublicLayout = ({ children }) => {
+  return (
+    <>
+      <Navbar />
+      <main className="min-h-screen">{children}</main>
+      <Footer />
+    </>
+  );
+};
+
+// Seed data on first load
+const AppContent = () => {
   useEffect(() => {
-    helloWorldApi();
+    const seedData = async () => {
+      try {
+        await axios.post(`${API}/seed`);
+      } catch (error) {
+        // Data already seeded or error - ignore
+      }
+    };
+    seedData();
   }, []);
 
   return (
-    <div>
-      <header className="App-header">
-        <a
-          className="App-link"
-          href="https://emergent.sh"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <img src="https://avatars.githubusercontent.com/in/1201222?s=120&u=2686cf91179bbafbc7a71bfbc43004cf9ae1acea&v=4" />
-        </a>
-        <p className="mt-5">Building something incredible ~!</p>
-      </header>
-    </div>
+    <Routes>
+      {/* Public Routes */}
+      <Route path="/" element={<PublicLayout><HomePage /></PublicLayout>} />
+      <Route path="/products" element={<PublicLayout><ProductsPage /></PublicLayout>} />
+      <Route path="/products/:id" element={<PublicLayout><ProductDetailPage /></PublicLayout>} />
+      <Route path="/cart" element={<PublicLayout><CartPage /></PublicLayout>} />
+      <Route path="/login" element={<PublicLayout><LoginPage /></PublicLayout>} />
+      <Route path="/register" element={<PublicLayout><RegisterPage /></PublicLayout>} />
+      
+      {/* Protected Routes */}
+      <Route path="/checkout" element={<PublicLayout><ProtectedRoute><CheckoutPage /></ProtectedRoute></PublicLayout>} />
+      <Route path="/orders" element={<PublicLayout><ProtectedRoute><OrdersPage /></ProtectedRoute></PublicLayout>} />
+      <Route path="/orders/:id" element={<PublicLayout><ProtectedRoute><OrderDetailPage /></ProtectedRoute></PublicLayout>} />
+      
+      {/* Admin Routes */}
+      <Route path="/admin" element={<AdminLayout />}>
+        <Route index element={<AdminDashboardPage />} />
+        <Route path="products" element={<AdminProductsPage />} />
+        <Route path="orders" element={<AdminOrdersPage />} />
+      </Route>
+      
+      {/* Catch all - redirect to home */}
+      <Route path="*" element={<Navigate to="/" replace />} />
+    </Routes>
   );
 };
 
 function App() {
   return (
-    <div className="App">
-      <BrowserRouter>
-        <Routes>
-          <Route path="/" element={<Home />}>
-            <Route index element={<Home />} />
-          </Route>
-        </Routes>
-      </BrowserRouter>
-    </div>
+    <BrowserRouter>
+      <AuthProvider>
+        <CartProvider>
+          <AppContent />
+          <Toaster position="top-right" richColors />
+        </CartProvider>
+      </AuthProvider>
+    </BrowserRouter>
   );
 }
 
