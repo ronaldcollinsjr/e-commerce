@@ -1,16 +1,16 @@
 import React from 'react';
-import FastMarquee from 'react-fast-marquee';
+import Marquee from 'react-fast-marquee';
 
-export const Marquee = ({ children, className = '', speed = 50, ...props }) => {
+export const MarqueeWrapper = ({ children, className = '', speed = 50, ...props }) => {
   return (
-    <FastMarquee
+    <Marquee
       className={`bg-black text-white py-3 border-y-2 border-primary ${className}`}
       speed={speed}
       gradient={false}
       {...props}
     >
       {children}
-    </FastMarquee>
+    </Marquee>
   );
 };
 
