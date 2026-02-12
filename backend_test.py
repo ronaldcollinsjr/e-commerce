@@ -279,7 +279,7 @@ class ECommerceAPITester:
             "variants": [
                 {"size": "M", "color": "Black", "stock": 10, "price_modifier": 0}
             ],
-            "featured": false
+            "featured": False
         }
 
         success3, created_product = self.run_test("Create Product (Admin)", "POST", "admin/products", 200, product_data)
