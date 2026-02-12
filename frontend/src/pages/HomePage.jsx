@@ -4,7 +4,7 @@ import axios from 'axios';
 import { motion } from 'framer-motion';
 import { ArrowRight, Sparkles, Truck, Shield } from 'lucide-react';
 import { ProductCard } from '../components/ProductCard';
-import { Marquee, MarqueeItem } from '../components/Marquee';
+import { MarqueeWrapper, MarqueeItem } from '../components/Marquee';
 import { Button } from '../components/ui/button';
 
 const API = `${process.env.REACT_APP_BACKEND_URL}/api`;
