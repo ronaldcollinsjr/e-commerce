@@ -22,6 +22,7 @@ export const ProductDetailPage = () => {
   const [selectedColor, setSelectedColor] = useState('');
   const [quantity, setQuantity] = useState(1);
   const [adding, setAdding] = useState(false);
+  const [imgError, setImgError] = useState(false);
 
   useEffect(() => {
     const fetchProduct = async () => {
@@ -56,6 +57,9 @@ export const ProductDetailPage = () => {
 
   const currentPrice = product ? product.price + (currentVariant?.price_modifier || 0) : 0;
   const inStock = currentVariant ? currentVariant.stock > 0 : false;
+  const fallbackImage = product?.category === 'clothes' 
+    ? 'https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=600'
+    : 'https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=600';
 
   const handleAddToCart = async () => {
     if (!user) {
@@ -110,10 +114,11 @@ export const ProductDetailPage = () => {
             className="aspect-square border-4 border-black shadow-brutal-lg overflow-hidden"
           >
             <img
-              src={product.image_url}
+              src={imgError ? fallbackImage : product.image_url}
               alt={product.name}
               className="w-full h-full object-cover"
               data-testid="product-image"
+              onError={() => setImgError(true)}
             />
           </motion.div>
 
