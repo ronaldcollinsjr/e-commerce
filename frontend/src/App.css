@@ -1,34 +1,103 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
+/* Brutal Button Styles */
+.btn-brutal {
+    @apply font-bold uppercase tracking-widest border-2 border-black shadow-brutal 
+           hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-brutal-sm 
+           active:translate-x-[4px] active:translate-y-[4px] active:shadow-none 
+           transition-all duration-150;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
-    }
+.btn-brutal-primary {
+    @apply btn-brutal bg-primary text-white;
 }
 
-.App-header {
-    background-color: #0f0f10;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
-    color: white;
+.btn-brutal-secondary {
+    @apply btn-brutal bg-white text-black hover:bg-secondary;
 }
 
-.App-link {
-    color: #61dafb;
+.btn-brutal-accent {
+    @apply btn-brutal bg-accent text-black;
 }
 
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
+/* Card Styles */
+.card-brutal {
+    @apply bg-white border-2 border-black p-4 shadow-brutal 
+           hover:shadow-brutal-lg transition-shadow duration-300;
+}
+
+/* Input Styles */
+.input-brutal {
+    @apply bg-white border-2 border-black h-12 px-4 
+           focus:ring-2 focus:ring-primary focus:border-primary 
+           outline-none font-space;
+}
+
+/* Navigation Link */
+.nav-link {
+    @apply font-bold uppercase tracking-widest text-sm
+           hover:text-primary transition-colors duration-200;
+}
+
+/* Product Card Animation */
+.product-card {
+    @apply card-brutal cursor-pointer;
+}
+
+.product-card:hover .product-image {
+    @apply scale-105;
+}
+
+/* Badge Styles */
+.badge-brutal {
+    @apply inline-flex items-center px-3 py-1 text-xs font-bold uppercase 
+           tracking-widest border-2 border-black;
+}
+
+/* Category Badge Colors */
+.badge-clothes {
+    @apply bg-primary text-white;
+}
+
+.badge-jewelry {
+    @apply bg-secondary text-black;
+}
+
+/* Marquee */
+.marquee-container {
+    @apply overflow-hidden whitespace-nowrap bg-black text-white py-3;
+}
+
+/* Skeleton Loading */
+.skeleton {
+    @apply animate-pulse bg-muted;
+}
+
+/* Quantity Selector */
+.qty-btn {
+    @apply w-10 h-10 border-2 border-black flex items-center justify-center 
+           font-bold text-lg hover:bg-black hover:text-white transition-colors;
+}
+
+/* Status Badge */
+.status-pending {
+    @apply bg-yellow-400 text-black;
+}
+
+.status-paid {
+    @apply bg-green-400 text-black;
+}
+
+.status-processing {
+    @apply bg-blue-400 text-black;
+}
+
+.status-shipped {
+    @apply bg-purple-400 text-white;
+}
+
+.status-delivered {
+    @apply bg-accent text-black;
+}
+
+.status-cancelled {
+    @apply bg-red-500 text-white;
 }
