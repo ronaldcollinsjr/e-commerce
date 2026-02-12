@@ -1,0 +1,167 @@
+{
+  "summary": {
+    "total_tests": 26,
+    "passed_tests": 26,
+    "failed_tests": 0,
+    "success_rate": 100.0
+  },
+  "test_results": [
+    {
+      "test": "Seed Data",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-02-12T21:28:00.177505"
+    },
+    {
+      "test": "Get All Products",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-02-12T21:28:00.212583"
+    },
+    {
+      "test": "Get Featured Products",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-02-12T21:28:00.250394"
+    },
+    {
+      "test": "Get Clothes Products",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-02-12T21:28:00.284638"
+    },
+    {
+      "test": "Get Jewelry Products",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-02-12T21:28:00.321045"
+    },
+    {
+      "test": "User Registration",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-02-12T21:28:00.578749"
+    },
+    {
+      "test": "Admin Login",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-02-12T21:28:00.836984"
+    },
+    {
+      "test": "Register for Login Test",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-02-12T21:28:01.097974"
+    },
+    {
+      "test": "User Login",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-02-12T21:28:01.355203"
+    },
+    {
+      "test": "Get User Profile",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-02-12T21:28:01.391284"
+    },
+    {
+      "test": "Get Products for Cart",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-02-12T21:28:01.425132"
+    },
+    {
+      "test": "Add to Cart",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-02-12T21:28:01.499754"
+    },
+    {
+      "test": "Get Cart",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-02-12T21:28:01.579525"
+    },
+    {
+      "test": "Update Cart Item",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-02-12T21:28:01.615672"
+    },
+    {
+      "test": "Clear Cart",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-02-12T21:28:01.650194"
+    },
+    {
+      "test": "Get Products for Order",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-02-12T21:28:01.684423"
+    },
+    {
+      "test": "Add Item for Order",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-02-12T21:28:01.718974"
+    },
+    {
+      "test": "Create Order",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-02-12T21:28:01.755323"
+    },
+    {
+      "test": "Process Payment",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-02-12T21:28:01.792990"
+    },
+    {
+      "test": "Get User Orders",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-02-12T21:28:01.866778"
+    },
+    {
+      "test": "Get Specific Order",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-02-12T21:28:01.899354"
+    },
+    {
+      "test": "Get Admin Stats",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-02-12T21:28:01.931595"
+    },
+    {
+      "test": "Get All Orders (Admin)",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-02-12T21:28:01.966641"
+    },
+    {
+      "test": "Create Product (Admin)",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-02-12T21:28:01.998964"
+    },
+    {
+      "test": "Update Product (Admin)",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-02-12T21:28:02.036739"
+    },
+    {
+      "test": "Delete Product (Admin)",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-02-12T21:28:02.069904"
+    }
+  ],
+  "timestamp": "2026-02-12T21:28:02.070733"
+}
