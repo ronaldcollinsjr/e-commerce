@@ -1,0 +1,156 @@
+{
+  "identity": {
+    "persona": "E1",
+    "mission": "Create a Neo-Brutalist Pop e-commerce experience that breaks the mold of generic fashion sites. Bold, loud, and unapologetically colorful.",
+    "principles": [
+      "Fusion over Imitation: Mix high-fashion editorial with raw brutalist web design.",
+      "Emotion First: Every interaction should feel 'snappy' and 'confident'.",
+      "Content is King: Products are the heroes, but the frame is the art.",
+      "Contrast: Maximum contrast. Black on White. Neon on Black."
+    ]
+  },
+  "typography": {
+    "primary_font": {
+      "name": "Syne",
+      "type": "Display",
+      "weights": ["400", "700", "800"],
+      "usage": "Headings, Hero Text, Big Numbers",
+      "import_url": "https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&display=swap"
+    },
+    "secondary_font": {
+      "name": "Space Grotesk",
+      "type": "Sans Serif",
+      "weights": ["300", "400", "500", "700"],
+      "usage": "Body text, UI elements, Buttons, Data",
+      "import_url": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700&display=swap"
+    },
+    "rules": [
+      "Headings must be TIGHT (tracking-tighter).",
+      "Body text should be readable but have personality.",
+      "Use UPPERCASE for labels and buttons."
+    ]
+  },
+  "colors": {
+    "palette": {
+      "background": "#FFFFFF",
+      "foreground": "#000000",
+      "primary": "#FF0080",
+      "primary_foreground": "#FFFFFF",
+      "secondary": "#CCFF00",
+      "secondary_foreground": "#000000",
+      "accent": "#00FFFF",
+      "accent_foreground": "#000000",
+      "muted": "#F3F4F6",
+      "muted_foreground": "#6B7280",
+      "border": "#000000",
+      "input": "#FFFFFF",
+      "ring": "#000000"
+    },
+    "usage": {
+      "background": "bg-white",
+      "text": "text-black",
+      "primary_button": "bg-[#FF0080] text-white hover:bg-[#D9006C]",
+      "secondary_button": "bg-[#CCFF00] text-black hover:bg-[#B3E600]",
+      "borders": "border-black border-2"
+    }
+  },
+  "visual_enhancers": {
+    "shadows": {
+      "hard": "4px 4px 0px 0px #000000",
+      "hard_hover": "2px 2px 0px 0px #000000",
+      "hard_active": "0px 0px 0px 0px #000000"
+    },
+    "borders": {
+      "default": "2px solid #000000",
+      "thick": "4px solid #000000"
+    },
+    "radius": {
+      "default": "0px",
+      "pill": "9999px"
+    },
+    "textures": "Use subtle noise overlays on solid color blocks to add depth."
+  },
+  "layout": {
+    "grid_system": "Bento Grid (Mode A: Tetris)",
+    "spacing": "Generous. Use p-8, p-12, p-16.",
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "strategies": [
+      "Asymmetry is key. Avoid perfect symmetry.",
+      "Use 'sticky' sidebars for filters on product lists.",
+      "Marquee text for announcements (use react-fast-marquee)."
+    ]
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground font-bold uppercase tracking-widest border-2 border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] active:translate-x-[4px] active:translate-y-[4px] active:shadow-none transition-all",
+      "secondary": "bg-white text-black font-bold uppercase tracking-widest border-2 border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:bg-secondary hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] active:translate-x-[4px] active:translate-y-[4px] active:shadow-none transition-all"
+    },
+    "cards": {
+      "product": "bg-white border-2 border-black p-4 shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] transition-shadow duration-300",
+      "feature": "bg-muted border-2 border-black p-8"
+    },
+    "inputs": {
+      "default": "bg-white border-2 border-black h-12 px-4 focus:ring-2 focus:ring-primary focus:border-transparent outline-none font-mono"
+    },
+    "navigation": {
+      "style": "Sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b-2 border-black",
+      "links": "font-bold uppercase tracking-widest hover:text-primary transition-colors"
+    }
+  },
+  "motion": {
+    "library": "framer-motion",
+    "preferences": {
+      "reduced_motion": "respect",
+      "type": "Snappy, spring-based animations.",
+      "page_transition": "Fade in + Slide up (y: 20 -> 0)"
+    },
+    "examples": {
+      "hover": "scale: 1.02, rotate: 1deg",
+      "click": "scale: 0.95"
+    }
+  },
+  "images": {
+    "hero": {
+      "url": "https://images.unsplash.com/photo-1764698192472-bdef82c89ac4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzB8MHwxfHNlYXJjaHwxfHxmYXNoaW9uJTIwbW9kZWwlMjBib2xkJTIwY29sb3JmdWwlMjBzdHJlZXR3ZWFyfGVufDB8fHx8MTc3MDkzMDkxN3ww&ixlib=rb-4.1.0&q=85",
+      "alt": "Bold fashion model in colorful outfit",
+      "usage": "Main Hero Banner"
+    },
+    "category_clothes": {
+      "url": "https://images.unsplash.com/photo-1764698192271-d6888c24e071?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzB8MHwxfHNlYXJjaHwyfHxmYXNoaW9uJTIwbW9kZWwlMjBib2xkJTIwY29sb3JmdWwlMjBzdHJlZXR3ZWFyfGVufDB8fHx8MTc3MDkzMDkxN3ww&ixlib=rb-4.1.0&q=85",
+      "alt": "Streetwear fashion outdoors",
+      "usage": "Clothes Category Card"
+    },
+    "category_jewelry": {
+      "url": "https://images.unsplash.com/photo-1657869208369-6d6e7f5b7013?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2ODh8MHwxfHNlYXJjaHwxfHx1bmlxdWUlMjBqZXdlbHJ5JTIwZ29sZCUyMHNpbHZlciUyMGNsb3NlJTIwdXAlMjBhcnRpc3RpY3xlbnwwfHx8fDE3NzA5MzA5MTl8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Artistic jewelry close-up",
+      "usage": "Jewelry Category Card"
+    },
+    "featured_product": {
+      "url": "https://images.unsplash.com/photo-1758297679736-2e6ff92d2021?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2ODh8MHwxfHNlYXJjaHwyfHx1bmlxdWUlMjBqZXdlbHJ5JTIwZ29sZCUyMHNpbHZlciUyMGNsb3NlJTIwdXAlMjBhcnRpc3RpY3xlbnwwfHx8fDE3NzA5MzA5MTl8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Gold buckle detail",
+      "usage": "Featured Product Section"
+    },
+    "promo_banner": {
+      "url": "https://images.unsplash.com/photo-1764698192655-2beff44ad6cc?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzB8MHwxfHNlYXJjaHwzfHxmYXNoaW9uJTIwbW9kZWwlMjBib2xkJTIwY29sb3JmdWwlMjBzdHJlZXR3ZWFyfGVufDB8fHx8MTc3MDkzMDkxN3ww&ixlib=rb-4.1.0&q=85",
+      "alt": "Colorful striped outfit",
+      "usage": "Promotional Banner"
+    }
+  },
+  "instructions_to_main_agent": [
+    "INSTALL FONTS: Add the Google Fonts import links to the <head> of public/index.html immediately.",
+    "TAILWIND CONFIG: Update tailwind.config.js to include the custom colors and font families (Syne, Space Grotesk).",
+    "SHADCN OVERRIDE: You must override the default Shadcn styles. Remove rounded corners (rounded-md -> rounded-none). Add borders.",
+    "LAYOUT: Use the 'Bento Grid' for the homepage. Do not just stack sections vertically.",
+    "INTERACTION: Ensure every button has the 'hard shadow' hover effect defined in components.buttons.primary.",
+    "MARQUEE: Implement a scrolling text marquee at the top or between sections using 'react-fast-marquee'.",
+    "IMAGES: Use the provided image URLs. Do not use placeholders."
+  ],
+  "universal_guidelines": [
+    "Do not use gradients for backgrounds. Use solid colors or noise textures.",
+    "Do not use 'Inter' font. Use 'Syne' for headings and 'Space Grotesk' for body.",
+    "Do not center text by default. Left align is stronger.",
+    "Ensure high contrast. Accessibility is key, but make it bold.",
+    "Use 'sonner' for toasts.",
+    "Use 'lucide-react' for icons."
+  ]
+}
